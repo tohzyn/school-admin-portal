@@ -1,0 +1,10 @@
+list of thing i would like to do in the admin section
+
+-edit student profile
+-edit teachers profile 
+-school management
+-revenue chart 
+-admin register
+-edit blog post
+-blog post 
+-mailings
